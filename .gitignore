@@ -1,0 +1,7 @@
+# Bases originais
+*.h5
+*.zip
+*.wav
+
+# Dados brutos
+icl_earEEG_dataset/
